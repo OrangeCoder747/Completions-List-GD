@@ -1,0 +1,29 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "orange-studios.completionslist",
+	"name": "Completions List",
+	"version": "v1.0.0",
+	"developer": "Orange Studios",
+	"description": "You can see all your completed levels!",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"links": {
+		"source": "https://github.com/OrangeCoder747/Completions-List-GD"
+	},
+	"issues": {
+		"info": "The link will take you to a Google Form where you can enter your concern.",
+		"url": "https://docs.google.com/forms/d/e/1FAIpQLSdwtKyfCNpdOxXEVVnSxDViz8a06FHpj0NL8UN-jMvznRyT1A/viewform?usp=publish-editor"
+	},
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	}
+}
