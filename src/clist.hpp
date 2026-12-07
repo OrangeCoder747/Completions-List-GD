@@ -8,6 +8,7 @@ protected:
     bool init() override;
     void keyBackClicked() override;
     void onBack(CCObject*);
+    void onSettings(CCObject* sender);
 public:
     static CListLayer* create();
     static cocos2d::CCScene* scene();
