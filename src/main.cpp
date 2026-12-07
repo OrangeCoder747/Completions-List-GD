@@ -1,5 +1,6 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/MenuLayer.hpp>
+#include "clist.hpp"
 
 using namespace geode::prelude;
 
@@ -31,7 +32,8 @@ class $modify(MyMenuLayer, MenuLayer) {
 
         return true;
     };
-    void onMyButton(CCObject*) {
-            FLAlertLayer::create("Completions List", "Coded by 0rxng!", "NICE")->show();
+    void onMyButton(CCObject* sender) {
+            auto scene = CListLayer::scene();
+            CCDirector::sharedDirector()->pushScene(CCTransitionFade::create(0.5f, scene));
         }
 };
